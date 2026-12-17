@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "paper-trace-digitiser"
+abstract: "A MATLAB tool that digitises hand-drawn traces on scanned paper graphs into numerical time series."
+type: software
+authors:
+  - family-names: Gerhards
+    given-names: Lukas-Daniel
+version: "1.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/lukasgerhards/paper-trace-digitiser"

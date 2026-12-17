@@ -1,0 +1,14 @@
+# MATLAB
+*.asv
+*.mat
+*.mex*
+slprj/
+# Outputs and data (never commit scans or results)
+*.jpeg
+*.jpg
+*.png
+*.tif
+*.txt
+*.csv
+# OS
+.DS_Store
